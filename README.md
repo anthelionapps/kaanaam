@@ -2,7 +2,7 @@
 
 Track the movies, series and anime you want to watch.
 
-**[Download Kaanaam 0.5.3 for Android](https://github.com/anthelionapps/kaanaam/raw/main/Kaanaam-0.5.3.apk)**
+**[Download Kaanaam 0.6.0 for Android](https://github.com/anthelionapps/kaanaam/raw/main/Kaanaam-0.6.0.apk)**
 
 1. Open the downloaded file and tap install. Android may ask you to allow installs from your browser.
 2. Continue with Google, then ask Anthelion to let you in.
